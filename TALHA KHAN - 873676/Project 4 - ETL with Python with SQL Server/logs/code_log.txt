@@ -1,0 +1,5 @@
+2026-12-20 21:36:44.757848: Data extraction complete. Initiating Transformation process
+2026-12-20 21:36:44.772028: Data transformation complete. Initiating Loading process
+2026-12-20 21:36:44.775927: Data saved to CSV file
+2026-12-20 21:36:44.776031: Database BanksDB ready hai
+2026-12-20 21:36:44.776752: Data loaded to SQL Server Database as a table, Executing queries
